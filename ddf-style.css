@@ -580,11 +580,24 @@ footer a:hover {
 
 .guide-rsc a {
     background-color: var(--brand-accent);
+    border: 1px solid var(--muted-border);
     padding: 7px;
     border-radius: 10px;
     color: var(--text-inverse);
     text-decoration: none;
     width: 50%;
+    margin-block: 10px;
+    
+}
+
+.guide-rsc a:hover {
+    background-color: var(--brand-accent-hover);
+    border: 1px solid var(--box-accent-hover);
+    padding: 7px;
+    border-radius: 10px;
+    color: var(--text-inverse);
+    text-decoration: none;
+    width: 52%;
     margin-block: 10px;
     
 }
