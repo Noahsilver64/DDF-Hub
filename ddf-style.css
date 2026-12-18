@@ -53,18 +53,53 @@ body {
     font-family: 'Outfit', sans-serif;
     background-color: var(--bg-main);
     color: var(--text-light);
-    padding: 40px 20px;
     line-height: 1.6;
 }
 
 main {
     display: flex;
     flex-direction: column;
+    padding: 0 20px;
 }
 
 /* ==========================================
    3. NAVIGATION BAR
    ========================================== */
+
+.home-navbar {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-light);
+    background-color: rgba(255, 255, 255, 0.95);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    padding: 16px 30px;
+    min-height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    border-bottom: 1px solid var(--muted-border);
+    backdrop-filter: blur(10px);
+    box-shadow: var(--box-shadow-subtle);
+}
+
+.home-navbar a {
+    color: var(--text-light);
+    text-decoration: none;
+    transition: color 0.2s ease, padding-bottom 0.2s ease;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.home-navbar a:hover {
+    color: var(--brand-accent);
+    border-bottom-color: var(--brand-accent);
+}
+
 
 .navbar {
     font-family: 'Outfit', sans-serif;
@@ -86,6 +121,7 @@ main {
     border-bottom: 1px solid var(--muted-border);
     backdrop-filter: blur(10px);
     box-shadow: var(--box-shadow-subtle);
+    margin-bottom: 20px;
 }
 
 .navbar a {
@@ -236,9 +272,9 @@ header p {
 
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 32px;
-    max-width: 1200px;
+    max-width: 100%;
     margin: 0 auto;
 }
 
@@ -645,7 +681,7 @@ footer a:hover {
 
 
 .titlepng {
-    display: flex;
+    display: block;
     margin: 0;
 }
 
@@ -694,6 +730,7 @@ footer a:hover {
 
     .card-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     .info-section h2 {
